@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ============================================================
+     SECTION 0: PAGE INFO — change this for every client
+     "title" = what shows in the browser tab and Google search
+     "description" = the sentence Google shows under the link
+============================================================ -->
+<title>Zample Café | Fresh Coffee, Baked Daily</title>
+<meta name="description" content="Zample Café — locally roasted coffee, fresh pastries, and made-to-order breakfast in the heart of downtown.">
+
+<!-- Fonts: display font for headings, body font for everything else -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============================================================
+     SECTION 1: NAVIGATION BAR
+     - Change "Corner & Co." to the client's business name (2 places: here + footer)
+     - Add/remove <a> links if the client wants more/fewer sections
+     - Each link's href="#id" must match a section id below exactly
+============================================================ -->
+<header class="site-header">
+  <nav class="navbar">
+    <a href="#top" class="logo">Zample Café</a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#visit">Visit</a></li>
+      <li><a href="#visit" class="nav-cta">Order Ahead</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- ============================================================
+       SECTION 2: HERO — first thing visitors see
+       - Replace the background image (see CSS: .hero)
+       - Swap the headline, subtext, and button text/link
+  ============================================================ -->
+  <section class="hero">
+    <div class="hero-content">
+      <p class="eyebrow">Downtown · Est. 2024</p>
+      <h1>Coffee worth<br>the walk.</h1>
+      <p class="hero-sub">Small-batch roasts, fresh pastries, and a menu made from scratch every morning.</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary">View Menu</a>
+        <a href="#visit" class="btn btn-ghost">Get Directions</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 3: MENU — the part clients will edit most often
+       - "menu-filters" buttons must have data-filter="X" matching
+         a category on the cards below (data-category="X")
+       - Each .menu-card is one repeatable block: copy/paste it,
+         change the 4 things marked below, done.
+  ============================================================ -->
+  <section class="menu-section" id="menu">
+    <div class="section-heading">
+      <p class="eyebrow">What's Fresh</p>
+      <h2>Today's Menu</h2>
+    </div>
+
+    <div class="menu-filters" id="menuFilters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="coffee">Coffee</button>
+      <button class="filter-btn" data-filter="food">Food</button>
+      <button class="filter-btn" data-filter="pastry">Pastries</button>
+    </div>
+
+    <div class="menu-grid" id="menuGrid">
+
+      <!-- MENU CARD — copy this whole <article> block to add a new item -->
+      <article class="menu-card" data-category="coffee">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500&q=80" alt="Oat milk latte in a ceramic cup" loading="lazy">
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-title">
+            <h3>Oat Milk Latte</h3>
+            <span class="price">$5.25</span>
+          </div>
+          <p class="ingredients">Double espresso, steamed oat milk, house vanilla syrup</p>
+        </div>
+      </article>
+
+      <article class="menu-card" data-category="coffee">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=500&q=80" alt="Cold brew coffee over ice" loading="lazy">
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-title">
+            <h3>Cold Brew</h3>
+            <span class="price">$4.50</span>
+          </div>
+          <p class="ingredients">18-hour steeped house blend, served over ice</p>
+        </div>
+      </article>
+
+      <article class="menu-card" data-category="food">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1550507992-eb63ffee0847?w=500&q=80" alt="Avocado toast on sourdough" loading="lazy">
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-title">
+            <h3>Avocado Toast</h3>
+            <span class="price">$9.00</span>
+          </div>
+          <p class="ingredients">Sourdough, smashed avocado, chili flake, lemon, flaky salt</p>
+        </div>
+      </article>
+
+      <article class="menu-card" data-category="pastry">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=500&q=80" alt="Fresh croissant" loading="lazy">
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-title">
+            <h3>Butter Croissant</h3>
+            <span class="price">$4.00</span>
+          </div>
+          <p class="ingredients">Laminated dough, baked fresh every morning</p>
+        </div>
+      </article>
+
+      <article class="menu-card" data-category="pastry">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=500&q=80" alt="Blueberry muffin" loading="lazy">
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-title">
+            <h3>Blueberry Muffin</h3>
+            <span class="price">$3.75</span>
+          </div>
+          <p class="ingredients">Wild blueberries, brown butter, turbinado sugar crust</p>
+        </div>
+      </article>
+
+      <article class="menu-card" data-category="food">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?w=500&q=80" alt="Breakfast sandwich" loading="lazy">
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-title">
+            <h3>Breakfast Sandwich</h3>
+            <span class="price">$8.50</span>
+          </div>
+          <p class="ingredients">Fried egg, cheddar, applewood bacon, brioche bun</p>
+        </div>
+      </article>
+      <!-- END MENU CARD -->
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 4: ABOUT — client's story, one photo, one paragraph
+  ============================================================ -->
+  <section class="about-section" id="about">
+    <div class="about-img">
+      <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=700&q=80" alt="Inside the café" loading="lazy">
+    </div>
+    <div class="about-content">
+      <p class="eyebrow">Our Story</p>
+      <h2>Made by hand, every single day.</h2>
+      <p>We started Zample Café with one idea: coffee shouldn't be rushed. Every roast, pastry, and plate is made fresh in-house, and every regular gets to know our baristas by name. Come sit, stay a while, and taste the difference small-batch makes.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 5: GALLERY — simple photo grid, swap images only
+  ============================================================ -->
+  <section class="gallery-section" id="gallery">
+    <div class="section-heading">
+      <p class="eyebrow">A Peek Inside</p>
+      <h2>The Space</h2>
+    </div>
+    <div class="gallery-grid">
+      <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=500&q=80" alt="Café counter" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?w=500&q=80" alt="Latte art" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=500&q=80" alt="Seating area" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?w=500&q=80" alt="Pastry case" loading="lazy">
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 6: VISIT / HOURS / CONTACT FORM
+       - Update address, hours list, and phone/email
+       - The form has no backend attached yet — see README note
+  ============================================================ -->
+  <section class="visit-section" id="visit">
+    <div class="visit-info">
+      <p class="eyebrow">Come Say Hi</p>
+      <h2>Visit Us</h2>
+      <p class="address">123 No Street<br>Fakesville, US 88877</p>
+      <ul class="hours">
+        <li><span>Mon – Fri</span><span>7:00am – 5:00pm</span></li>
+        <li><span>Saturday</span><span>8:00am – 5:00pm</span></li>
+        <li><span>Sunday</span><span>8:00am – 2:00pm</span></li>
+      </ul>
+      <p class="contact-line">📞 (256) 123-4567 &nbsp;·&nbsp; ✉️ hello@zamplecafe.com</p>
+    </div>
+
+    <form class="contact-form" id="contactForm">
+      <h3>Send us a message</h3>
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="4" required></textarea>
+
+      <button type="submit" class="btn btn-primary">Send Message</button>
+      <p class="form-status" id="formStatus" aria-live="polite"></p>
+    </form>
+  </section>
+
+</main>
+
+<!-- ============================================================
+     SECTION 7: FOOTER — business name + social links + year
+============================================================ -->
+<footer class="site-footer">
+  <p class="footer-logo">Zample Café</p>
+  <div class="footer-social">
+    <a href="#" aria-label="Instagram">Instagram</a>
+    <a href="#" aria-label="Facebook">Facebook</a>
+  </div>
+  <p class="footer-copy">&copy; <span id="year"></span> Zample Café. All rights reserved.</p>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
